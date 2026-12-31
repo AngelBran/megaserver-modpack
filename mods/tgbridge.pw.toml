@@ -1,0 +1,22 @@
+filename = 'tgbridge-0.9.14-forge-1.20.1.jar'
+name = "vanutp's Telegram Bridge"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.9.14'
+
+[download]
+hash = '138b3ed1564ef8e55eb279b37245dbd088ba99aff940cb92a0e20f7d6f33c0f44a79fab21543a7f49861db26ddde7e1fd4072c0a51652183f37c5c445faa244e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QI59B2cO/versions/keA1NChu/tgbridge-0.9.14-forge-1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'QI59B2cO'
+version = 'keA1NChu'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'

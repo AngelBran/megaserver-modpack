@@ -1075,6 +1075,11 @@ hash = "e14ca397d635ed460d95f0db6f6628f615962b7d953d3846107f3d930d9a7b52"
 metafile = true
 
 [[files]]
+file = "mods/tgbridge.pw.toml"
+hash = "d31bfa3eb322b5e7b373552059045a4ecd0775745b7a040c41d1ba97a429ee39"
+metafile = true
+
+[[files]]
 file = "mods/thermal-dynamics.pw.toml"
 hash = "1dd18aaf8f94f743449e2d9e8db0971d3e71a821cf49e95ecf9450e48f05cb22"
 metafile = true

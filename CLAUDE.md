@@ -65,7 +65,7 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
   `hash`). No van en la instancia ni les llegan a los amigos (`.packwizignore`); los sube `sincronizar-servidor.ps1`. Para actualizar uno, cambia
   esos datos por los de la versión nueva; para quitarlo, borra el archivo. Luego, `sincronizar-servidor`.
   Comprueba que sus dependencias estén en el pack o también en esa carpeta.
-- `tgbridge` guarda el token del bot de Telegram en `config/tgbridge/config.yml`, solo en el servidor. No lo
+- `tgbridge` va en la instancia y en el pack: sin el, el cliente marca el servidor con una X roja. Guarda el token del bot de Telegram en `config/tgbridge/config.yml`, solo en el servidor. No lo
   copies al repo ni lo muestres.
 
 ## Reglas
