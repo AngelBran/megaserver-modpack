@@ -31,7 +31,7 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
 - **Generados, no editar a mano** (se borran y recrean en cada ejecución): `mods/`, `config/`,
   `defaultconfigs/`, `resourcepacks/`, `shaderpacks/`, `pack.toml`, `server/MegaServer2.zip`.
   `index.toml` lo mantiene `packwiz refresh`. Para cambiar un mod o config, hazlo en la instancia.
-- **Editables:** `actualizar-pack.ps1`, `sincronizar-servidor.ps1`, `servidor.ps1`, `sftp-comun.ps1`, los `.cmd`, `README.md`, `.packwizignore`, `.gitignore`.
+- **Editables:** `mods-servidor/`, `actualizar-pack.ps1`, `sincronizar-servidor.ps1`, `servidor.ps1`, `sftp-comun.ps1`, los `.cmd`, `README.md`, `.packwizignore`, `.gitignore`.
 - **Fuera de git:** `tools/packwiz.exe` (se descarga de
   <https://nightly.link/packwiz/packwiz/workflows/go/main>) y los ZIP de `server/`.
 - Los archivos nuevos en la raíz que no sean del juego deben añadirse a `.packwizignore`; si no,
@@ -61,6 +61,12 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
   - Una ejecución a la vez: el hosting corta las conexiones seguidas, y el script ya reintenta solo.
 - Credenciales y registro en `%USERPROFILE%\.megaserver`, fuera del repo. No las muestres ni las copies aquí.
 - `files-server/` es la copia local de la primera instalación; no se actualiza sola.
+- **Mods solo de servidor:** un `.pw.toml` por mod en `mods-servidor/` (`filename`, `url`, `hash-format` y
+  `hash`). No van en la instancia ni les llegan a los amigos (`.packwizignore`); los sube `sincronizar-servidor.ps1`. Para actualizar uno, cambia
+  esos datos por los de la versión nueva; para quitarlo, borra el archivo. Luego, `sincronizar-servidor`.
+  Comprueba que sus dependencias estén en el pack o también en esa carpeta.
+- `tgbridge` guarda el token del bot de Telegram en `config/tgbridge/config.yml`, solo en el servidor. No lo
+  copies al repo ni lo muestres.
 
 ## Reglas
 

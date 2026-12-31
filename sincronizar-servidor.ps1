@@ -1,4 +1,5 @@
-# Sincroniza por SFTP los mods de la instancia de Prism con el servidor.
+# Sincroniza por SFTP con el servidor los mods de la instancia de Prism y los de
+# mods-servidor/ (solo de servidor, no van en el pack de los amigos).
 #   .\sincronizar-servidor.ps1            aplica los cambios
 #   .\sincronizar-servidor.ps1 -Simular   solo muestra lo que haria
 # Solo toca la carpeta mods/ del servidor. No reinicia el servidor.
@@ -17,8 +18,35 @@ $SoloCliente = @(
 . "$PSScriptRoot\sftp-comun.ps1"
 $Registro = "$Privado\servidor-mods.txt"   # mods que subio este script
 $Mods     = "$Instancia\minecraft\mods"
+$SoloServidor = "$PSScriptRoot\mods-servidor"   # un .pw.toml por mod
+$Descargas    = "$Privado\mods-servidor"       # sus .jar, para no bajarlos cada vez
 
 if (!(Test-Path $Mods)) { throw "No se encontro la carpeta de mods: $Mods" }
+
+# Devuelve el .jar que describe un .pw.toml, bajandolo si falta y comprobando su hash
+function Get-ModServidor([string]$Toml) {
+    $txt = [IO.File]::ReadAllText($Toml)
+    $d = @{}
+    foreach ($k in 'filename', 'url', 'hash-format', 'hash') {
+        if ($txt -notmatch "(?m)^$k = (['`"])(.+?)\1\s*$") { throw "Falta $k en $Toml" }
+        $d[$k] = $Matches[2]
+    }
+    if ($d.filename -notmatch '^[^\\/:]+\.jar$') { throw "filename no valido en $Toml" }
+    $jar = Join-Path $Descargas $d.filename
+    if (!(Test-Path -LiteralPath $jar) -or (Get-FileHash -LiteralPath $jar -Algorithm $d.'hash-format').Hash -ne $d.hash) {
+        New-Item -ItemType Directory -Force $Descargas | Out-Null
+        [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+        $ProgressPreference = 'SilentlyContinue'   # la barra frena mucho la descarga en PS 5.1
+        $parcial = "$Descargas\descarga.part"
+        Invoke-WebRequest $d.url -OutFile $parcial -UseBasicParsing
+        if ((Get-FileHash -LiteralPath $parcial -Algorithm $d.'hash-format').Hash -ne $d.hash) {
+            Remove-Item -LiteralPath $parcial
+            throw "$($d.filename) no coincide con el hash de $Toml"
+        }
+        Move-Item -LiteralPath $parcial $jar -Force
+    }
+    return (Get-Item -LiteralPath $jar)
+}
 
 function Get-ModsRemotos {
     $r = @{}
@@ -38,6 +66,11 @@ foreach ($f in @(Get-ChildItem $Mods -File | Where-Object { $_.Extension -eq '.j
     $locales[$nombre] = $f
 }
 if (!$locales.Count) { throw 'La instancia no tiene mods; no se toca el servidor' }
+foreach ($t in @(Get-ChildItem $SoloServidor -Filter *.pw.toml -ErrorAction SilentlyContinue)) {
+    $f = Get-ModServidor $t.FullName
+    if ($locales.ContainsKey($f.Name)) { throw "$($f.Name) esta en la instancia y en mods-servidor/; quitalo de uno de los dos" }
+    $locales[$f.Name] = $f
+}
 
 $remotos = Get-ModsRemotos
 $propios = @()
@@ -80,7 +113,7 @@ if ($subir.Count -or $retirar.Count) {
 
     $final = Get-ModsRemotos
     $mal = @($locales.Keys | Where-Object { $final[$_] -ne $locales[$_].Length }) + @($retirar | Where-Object { $final.ContainsKey($_) })
-    if ($mal.Count) { throw "El servidor no quedo igual que la instancia: $($mal -join ', ')" }
+    if ($mal.Count) { throw "El servidor no quedo con los mods esperados: $($mal -join ', ')" }
 }
 [IO.File]::WriteAllLines($Registro, [string[]]@($locales.Keys | Sort-Object), $Utf8)
 

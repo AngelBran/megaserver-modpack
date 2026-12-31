@@ -15,6 +15,7 @@ $PackUrl   = 'https://raw.githubusercontent.com/AngelBran/megaserver-modpack/mai
 $Excluir = @(
     'config/resourceful-config-web.json'      # contiene una contrasena
     'config/touhou_little_maid/sites/*'       # claves de API
+    'config/tgbridge/*'                       # token del bot de Telegram
     'config/backups/*', 'config/*/backups/*', '*.bak', '*.bak.*'
     'config/jeiworldgen-*.dat', 'config/embeddium-fingerprint.json'
     'config/etf_warnings.json', 'config/almostunified/debug.json'
