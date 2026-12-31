@@ -28,6 +28,13 @@ $Preservar = @(
     'config/bridgingmod.json', 'config/yacl.json5'
 )
 
+# Mods que CurseForge no deja descargar automaticamente (project-id).
+# Se enlaza el mismo archivo desde Modrinth, buscandolo por su hash.
+$ModsPorModrinth = @(
+    '840098'  # loot-bags-plus
+    '1261370'  # ohaydens-mob-control
+)
+
 # --- NO TOCAR DE AQUI PARA ABAJO ---
 $Repo    = $PSScriptRoot
 $Mc      = Join-Path $Instancia 'minecraft'
@@ -41,6 +48,18 @@ function Test-Patron([string]$Ruta, [string[]]$Patrones) {
 function Invoke-Exe([string]$Exe, [string[]]$Argumentos) {
     & $Exe @Argumentos
     if ($LASTEXITCODE -ne 0) { throw "Fallo: $Exe $Argumentos (codigo $LASTEXITCODE)" }
+}
+# Cambia la descarga de CurseForge por la URL de Modrinth del archivo identico
+function Convert-AModrinth([string]$Txt, [string]$Ruta) {
+    $nombre = Split-Path $Ruta -Leaf
+    $sha1 = (Get-FileHash -LiteralPath $Ruta -Algorithm SHA1).Hash.ToLower()
+    [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+    try { $v = Invoke-RestMethod "https://api.modrinth.com/v2/version_file/${sha1}?algorithm=sha1" -UseBasicParsing }
+    catch { throw "No se pudo obtener $nombre de Modrinth: $($_.Exception.Message). Si es un 404, esa version no esta en Modrinth: usa en Prism una que si este, o quita su id de `$ModsPorModrinth para que se baje a mano." }
+    $f = @($v.files | Where-Object { $_.hashes.sha1 -eq $sha1 })[0]
+    if (!$f.url) { throw "Modrinth no devolvio la URL de $nombre" }
+    $descarga = "[download]`nurl = `"$($f.url)`"`nhash-format = `"sha512`"`nhash = `"$($f.hashes.sha512)`"`n`n"
+    return ($Txt -replace '(?ms)^\[download\].*?(?=^\[|\z)', $descarga.Replace('$', '$$'))
 }
 
 if (!(Test-Path "$Mc\mods\.index")) { throw "No se encontro la instancia o sus metadatos: $Mc" }
@@ -81,6 +100,10 @@ try {
             $txt = $txt -replace "(?m)^side = '(server|)'", "side = 'both'"
             # Prism deja url vacia en CurseForge y packwiz-installer la rechaza
             $txt = $txt -replace "(?m)^url = ''\r?\n", ''
+            if ($txt -match '(?m)^project-id = (\d+)\s*$' -and $Matches[1] -in $ModsPorModrinth) {
+                $txt = Convert-AModrinth $txt $ruta
+                Write-Output "Enlazado desde Modrinth: $archivo"
+            }
             New-Item -ItemType Directory -Force "$Repo\$d" | Out-Null
             $base = $t.Name -replace '(\.pw)?\.toml$', ''
             [IO.File]::WriteAllText("$Repo\$d\$base.pw.toml", $txt, $Utf8)
@@ -134,12 +157,12 @@ try {
     Invoke-Exe $Packwiz @('refresh')
 
     # Instancia minima para los amigos
-    $zip = "$Repo\amigos\MegaServer2-amigos.zip"
+    $zip = "$Repo\server\MegaServer2.zip"
     $tmp = Join-Path $env:TEMP "megaserver-amigos-$PID"
     try {
         New-Item -ItemType Directory -Force "$tmp\minecraft" | Out-Null
         Copy-Item "$Instancia\mmc-pack.json" $tmp
-        Copy-Item "$Repo\amigos\packwiz-installer-bootstrap.jar" "$tmp\minecraft"
+        Copy-Item "$Repo\server\packwiz-installer-bootstrap.jar" "$tmp\minecraft"
         $cfg = "[General]`nConfigVersion=1.3`nInstanceType=OneSix`nname=$PackName`niconKey=default`n" +
                "OverrideCommands=true`nPreLaunchCommand=\`"`$INST_JAVA\`" -jar packwiz-installer-bootstrap.jar $PackUrl`n"
         [IO.File]::WriteAllText("$tmp\instance.cfg", $cfg, $Utf8)

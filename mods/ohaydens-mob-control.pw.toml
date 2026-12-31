@@ -8,9 +8,9 @@ x-prismlauncher-release-type = 'beta'
 x-prismlauncher-version-number = 'mobcontrol-1.20.1-2.0.1-beta-2.jar'
 
 [download]
-hash = '1a8976343bb8fd524e48a6bdf104228b4255e50a'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+url = "https://cdn.modrinth.com/data/4gTwBSot/versions/8wX09mnL/mobcontrol-1.20.1-2.0.1-beta-2.jar"
+hash-format = "sha512"
+hash = "540597580f0518e32f62042d26da87950c600a4530711970d412e4c91c82f5002c02002a6136c7911fa7bb67878733ab579bf14edd4d287a3beec9f1c1dbb587"
 
 [update.curseforge]
 file-id = 8454160

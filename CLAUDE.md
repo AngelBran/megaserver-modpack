@@ -1,0 +1,78 @@
+# CLAUDE.md
+
+Modpack **MegaServer 2** (Minecraft 1.20.1, Forge) en formato [packwiz](https://packwiz.infra.link/).
+Los amigos lo instalan con Prism Launcher y se actualiza solo al darle a "Jugar".
+
+## Cómo funciona
+
+```
+Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)  --packwiz-installer-->  amigos
+```
+
+- **La fuente de verdad es la instancia**, no este repo:
+  `%APPDATA%\PrismLauncher\instances\MegaServer 2`. El script solo la lee.
+- Los amigos leen `https://raw.githubusercontent.com/AngelBran/megaserver-modpack/main/pack.toml`.
+  Todo push a `main` les llega en unos 5 minutos (caché de GitHub). No hay entorno de pruebas.
+
+## Comandos
+
+| Comando | Qué hace |
+|---|---|
+| `actualizar-pack.cmd` | Regenera el pack y el ZIP de amigos, sin subir nada |
+| `publicar-pack.cmd` | Lo anterior, más commit y push a `main` |
+| `powershell -NoProfile -ExecutionPolicy Bypass -File actualizar-pack.ps1 [-Publicar]` | Igual, sin el `pause` final |
+
+`publicar-pack` hace `git add -A`: sube cualquier archivo no ignorado que haya en el repo.
+
+## Archivos
+
+- **Generados, no editar a mano** (se borran y recrean en cada ejecución): `mods/`, `config/`,
+  `defaultconfigs/`, `resourcepacks/`, `shaderpacks/`, `pack.toml`, `server/MegaServer2.zip`.
+  `index.toml` lo mantiene `packwiz refresh`. Para cambiar un mod o config, hazlo en la instancia.
+- **Editables:** `actualizar-pack.ps1`, los `.cmd`, `README.md`, `.packwizignore`, `.gitignore`.
+- **Fuera de git:** `tools/packwiz.exe` (se descarga de
+  <https://nightly.link/packwiz/packwiz/workflows/go/main>) y los ZIP de `server/`.
+- Los archivos nuevos en la raíz que no sean del juego deben añadirse a `.packwizignore`; si no,
+  se instalan en la carpeta de Minecraft de los amigos.
+
+## Configuración en `actualizar-pack.ps1`
+
+- `$Excluir`: configs que nunca se publican (secretos, cachés, backups, datos por mundo).
+- `$Preservar`: preferencias personales. Se instalan una vez y no se vuelven a sobrescribir.
+- `$ModsPorModrinth`: project-id de CurseForge de los mods sin descarga automática (Loot+ y Mob
+  Control). El script busca el mismo archivo en Modrinth por su hash y enlaza esa URL. Si esa
+  versión no está en Modrinth, el script se detiene sin publicar.
+
+## Reglas
+
+- **El repo es público.** Antes de publicar configs de un mod nuevo, comprueba que no tengan
+  contraseñas ni claves de API. `config/resourceful-config-web.json` contiene una contraseña y
+  `config/touhou_little_maid/sites/` está pensada para claves de API: deben seguir en `$Excluir`.
+- No subas al repo los `.jar` de `$ModsPorModrinth`: sus autores limitan la distribución.
+- No quites `* -text` de `.gitattributes`: convertir saltos de línea rompe los hashes de packwiz.
+- Los commits usan el correo noreply de GitHub, configurado solo en este repo. No lo cambies.
+- Guarda el `.ps1` en ASCII (sin tildes): Windows PowerShell 5.1 lee mal UTF-8 sin BOM.
+
+## Detalles que no son obvios
+
+- Prism marca como `side = 'server'` mods que el cliente también necesita, y packwiz-installer se
+  los saltaría. El script los pasa a `both`.
+- Prism escribe `url = ''` en los mods de CurseForge y packwiz-installer falla con eso. El script
+  elimina la línea.
+- Un `.jar` sin metadatos, o que no coincide con su hash, se sube completo al repo (hoy solo
+  `kotlinforforge`). Revisa el aviso del script antes de publicar.
+- Los mods desactivados en Prism (`.jar.disabled`) no entran en el pack.
+- Si cambia la versión de Forge o Minecraft, hay que volver a pasar el ZIP a los amigos.
+
+## Cómo probar un cambio del script
+
+1. Ejecuta `actualizar-pack.ps1` sin `-Publicar`.
+2. Sirve el pack en local: `tools\packwiz.exe serve --refresh=false -p 18080`.
+3. Descomprime el ZIP de amigos en una carpeta temporal vacía y, dentro de `minecraft`, ejecuta con Java 17:
+   `java -jar packwiz-installer-bootstrap.jar -g http://localhost:18080/pack.toml`
+4. Debe terminar con `Finished successfully!`, y los `.jar` deben ser idénticos a los de la instancia.
+
+## Proyecto relacionado
+
+`..\satisminecraft-datapacks`: datapacks y scripts de backup/restore de **otra** instancia
+(`1.20.1(1)`). No conectes esos scripts a MegaServer 2 sin cambiar antes sus rutas.

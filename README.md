@@ -3,10 +3,10 @@
 Forge 1.20.1. Se actualiza solo al abrir el juego, con [packwiz](https://packwiz.infra.link/).
 
 ## Para jugar
-1. En Prism Launcher: **Añadir instancia > Importar** y elige `MegaServer2-amigos.zip`.
+1. En Prism Launcher: **Añadir instancia > Importar** y elige `MegaServer2.zip`.
 2. Dale a **Jugar**. La primera vez se descargan todos los mods.
-3. El instalador pedirá bajar a mano Loot+ y Mob Control, porque sus autores no permiten la
-   descarga automática. Abre los enlaces que muestra y guarda cada archivo en la carpeta que indica.
+
+El ZIP solo se importa una vez. Hará falta uno nuevo si cambia la versión de Forge o Minecraft.
 
 Si ya tenías una instancia, usa esta nueva y copia tu carpeta `saves` si la necesitas.
 

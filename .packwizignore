@@ -1,7 +1,8 @@
 /tools/
-/amigos/
+/server/
 /*.ps1
 /*.cmd
 /README.md
 /.gitattributes
 /.gitignore
+/CLAUDE.md

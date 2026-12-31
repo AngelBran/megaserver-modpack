@@ -830,7 +830,7 @@ metafile = true
 
 [[files]]
 file = "mods/loot-bags-plus.pw.toml"
-hash = "217e37b06645f3903ac0b43e41cf0478de2f01ef1706c7b264743f7b9315bbdf"
+hash = "f167ba60ca5ff328f5ba0b5332e75cc813c35b34619a1e781117d938462e8c49"
 metafile = true
 
 [[files]]
@@ -870,7 +870,7 @@ metafile = true
 
 [[files]]
 file = "mods/ohaydens-mob-control.pw.toml"
-hash = "d9ec71a7543df1a1721dd8d4f9ae3e0bc294863889634ea7e8aa52e3a7c9325d"
+hash = "eda4eedeb4c7ba691d7c9f5079ba05b30819d755a7034b0d888bff4a777598f8"
 metafile = true
 
 [[files]]
