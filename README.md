@@ -13,6 +13,9 @@ Si ya tenías una instancia, usa esta nueva y copia tu carpeta `saves` si la nec
 ## Para publicar cambios
 1. Cambia mods o configs en la instancia de Prism y cierra el juego.
 2. Ejecuta `publicar-pack.cmd`. Para revisar antes sin subir nada, usa `actualizar-pack.cmd`.
+3. Reinicia el servidor desde el panel: `publicar-pack.cmd` también le sincroniza los mods.
+
+Para sincronizar solo el servidor, usa `sincronizar-servidor.cmd`. No sincroniza configs.
 
 `tools/packwiz.exe` no se sube al repo. Se descarga de
 <https://nightly.link/packwiz/packwiz/workflows/go/main>.

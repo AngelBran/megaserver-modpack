@@ -19,7 +19,8 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
 | Comando | Qué hace |
 |---|---|
 | `actualizar-pack.cmd` | Regenera el pack y el ZIP de amigos, sin subir nada |
-| `publicar-pack.cmd` | Lo anterior, más commit y push a `main` |
+| `publicar-pack.cmd` | Lo anterior, más commit y push a `main`, y sincroniza los mods del servidor |
+| `sincronizar-servidor.cmd [-Simular]` | Solo sincroniza los mods del servidor (`-Simular`: no cambia nada) |
 | `powershell -NoProfile -ExecutionPolicy Bypass -File actualizar-pack.ps1 [-Publicar]` | Igual, sin el `pause` final |
 
 `publicar-pack` hace `git add -A`: sube cualquier archivo no ignorado que haya en el repo.
@@ -29,7 +30,7 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
 - **Generados, no editar a mano** (se borran y recrean en cada ejecución): `mods/`, `config/`,
   `defaultconfigs/`, `resourcepacks/`, `shaderpacks/`, `pack.toml`, `server/MegaServer2.zip`.
   `index.toml` lo mantiene `packwiz refresh`. Para cambiar un mod o config, hazlo en la instancia.
-- **Editables:** `actualizar-pack.ps1`, los `.cmd`, `README.md`, `.packwizignore`, `.gitignore`.
+- **Editables:** `actualizar-pack.ps1`, `sincronizar-servidor.ps1`, los `.cmd`, `README.md`, `.packwizignore`, `.gitignore`.
 - **Fuera de git:** `tools/packwiz.exe` (se descarga de
   <https://nightly.link/packwiz/packwiz/workflows/go/main>) y los ZIP de `server/`.
 - Los archivos nuevos en la raíz que no sean del juego deben añadirse a `.packwizignore`; si no,
@@ -43,6 +44,17 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
   Control). El script busca el mismo archivo en Modrinth por su hash y enlaza esa URL. Si esa
   versión no está en Modrinth, el script se detiene sin publicar.
 
+## Servidor
+
+- PebbleHost, Forge 1.20.1 con Java 17. El panel instala su propia versión de Forge (47.4.32).
+- `sincronizar-servidor.ps1` sube por SFTP los mods de la instancia, salvo los de `$SoloCliente`. Un mod
+  nuevo que sea solo de cliente hay que añadirlo ahí. Si el cliente dice que falta un mod en el
+  servidor, quítalo de ahí (pasó con Searchables e InventoryHUD).
+- Los mods retirados o reemplazados se mueven a `mods-retirados/` en el servidor. Los `.jar` que no subió
+  el script no se tocan. Las configs no se sincronizan, y el reinicio es manual.
+- Credenciales y registro en `%USERPROFILE%\.megaserver`, fuera del repo. No las muestres ni las copies aquí.
+- `files-server/` es la copia local de la primera instalación; no se actualiza sola.
+
 ## Reglas
 
 - **El repo es público.** Antes de publicar configs de un mod nuevo, comprueba que no tengan
@@ -52,6 +64,8 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
 - No quites `* -text` de `.gitattributes`: convertir saltos de línea rompe los hashes de packwiz.
 - Los commits usan el correo noreply de GitHub, configurado solo en este repo. No lo cambies.
 - Guarda el `.ps1` en ASCII (sin tildes): Windows PowerShell 5.1 lee mal UTF-8 sin BOM.
+- No pruebes los mods (ni arranques el servidor en local) antes de subirlos al servidor: de eso ya se
+  encarga el usuario.
 
 ## Detalles que no son obvios
 

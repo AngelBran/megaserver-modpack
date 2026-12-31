@@ -1,6 +1,7 @@
 # Copia mods y configs de la instancia de Prism a este repo en formato packwiz.
 #   .\actualizar-pack.ps1             solo prepara los archivos locales
-#   .\actualizar-pack.ps1 -Publicar   ademas hace commit y push a GitHub
+#   .\actualizar-pack.ps1 -Publicar   ademas hace commit y push a GitHub, y sincroniza
+#                                     los mods con el servidor
 # La instancia solo se lee, nunca se modifica.
 param([switch]$Publicar)
 $ErrorActionPreference = 'Stop'
@@ -191,5 +192,7 @@ try {
         # Siempre se intenta el push, por si uno anterior fallo
         Invoke-Exe git @('push', '-u', 'origin', 'main')
         Write-Output 'Publicado. GitHub puede tardar unos 5 minutos en servir la version nueva.'
+        try { & "$Repo\sincronizar-servidor.ps1" }
+        catch { throw "El pack SI se publico, pero el servidor NO se sincronizo: $($_.Exception.Message) Repite con sincronizar-servidor.cmd" }
     }
 } finally { Pop-Location }
