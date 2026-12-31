@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/InventoryHUD/curios.json"
-hash = "de5deac0c1972a544038ff82bf058ff63ec57b09e6c3fcbcb827f2b542a4b5b9"
+hash = "ab6f8b3fa741fe4adca4669d88ee0414d4d81e45f31cf5d1ba95d2fd0314db88"
 preserve = true
 
 [[files]]
@@ -287,6 +287,11 @@ hash = "a652b6677ea0ca67e2e4d172ba351ea7aaf55f09705b0038907049331fcdd2fd"
 preserve = true
 
 [[files]]
+file = "config/inventoryprofilesnext/villager-trading-config.json"
+hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+preserve = true
+
+[[files]]
 file = "config/jade/hide-blocks.json"
 hash = "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
 preserve = true
@@ -337,6 +342,16 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 preserve = true
 
 [[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "e9f5bb0f87e274a910aec26be428e6a1c963fcddee78f1743b6ffbc5e1c3ef5c"
+preserve = true
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "359bee5c7a36ba751976b3f8e47d2a3fdf9b3a8fd40d0efdb6fe94e1a007b995"
+preserve = true
+
+[[files]]
 file = "config/jei/client/jei-client.ini"
 hash = "ac79ada512769bcba1740e787333c50742c19c8d1c8d92b583460bbf5e0f63ea"
 preserve = true
@@ -354,6 +369,11 @@ preserve = true
 [[files]]
 file = "config/jei/client/jei-mod-id-format.ini"
 hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "2b636a9369fea67710d48218a6136e2d81f5382ecf813e8c0360c1443e450222"
 preserve = true
 
 [[files]]
@@ -481,7 +501,7 @@ preserve = true
 
 [[files]]
 file = "config/mobcontrol.toml"
-hash = "77b948ae3c3dd624a2356297e37f82ae8bd898b780b5ae73e80ed9a35b1fa978"
+hash = "1026a803b051ffe9c54571d5a88a6bafecf741d73be202d9c75474ccbd87ecd2"
 
 [[files]]
 file = "config/mysticalagradditions-common.toml"
