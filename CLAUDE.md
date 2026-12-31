@@ -21,6 +21,7 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
 | `actualizar-pack.cmd` | Regenera el pack y el ZIP de amigos, sin subir nada |
 | `publicar-pack.cmd` | Lo anterior, más commit y push a `main`, y sincroniza los mods del servidor |
 | `sincronizar-servidor.cmd [-Simular]` | Solo sincroniza los mods del servidor (`-Simular`: no cambia nada) |
+| `servidor.cmd <accion> [ruta] [destino]` | Usa el SFTP del servidor: `listar`, `ver`, `bajar`, `subir` |
 | `powershell -NoProfile -ExecutionPolicy Bypass -File actualizar-pack.ps1 [-Publicar]` | Igual, sin el `pause` final |
 
 `publicar-pack` hace `git add -A`: sube cualquier archivo no ignorado que haya en el repo.
@@ -30,7 +31,7 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
 - **Generados, no editar a mano** (se borran y recrean en cada ejecución): `mods/`, `config/`,
   `defaultconfigs/`, `resourcepacks/`, `shaderpacks/`, `pack.toml`, `server/MegaServer2.zip`.
   `index.toml` lo mantiene `packwiz refresh`. Para cambiar un mod o config, hazlo en la instancia.
-- **Editables:** `actualizar-pack.ps1`, `sincronizar-servidor.ps1`, los `.cmd`, `README.md`, `.packwizignore`, `.gitignore`.
+- **Editables:** `actualizar-pack.ps1`, `sincronizar-servidor.ps1`, `servidor.ps1`, `sftp-comun.ps1`, los `.cmd`, `README.md`, `.packwizignore`, `.gitignore`.
 - **Fuera de git:** `tools/packwiz.exe` (se descarga de
   <https://nightly.link/packwiz/packwiz/workflows/go/main>) y los ZIP de `server/`.
 - Los archivos nuevos en la raíz que no sean del juego deben añadirse a `.packwizignore`; si no,
@@ -52,6 +53,12 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
   servidor, quítalo de ahí (pasó con Searchables e InventoryHUD).
 - Los mods retirados o reemplazados se mueven a `mods-retirados/` en el servidor. Los `.jar` que no subió
   el script no se tocan. Las configs no se sincronizan, y el reinicio es manual.
+- **Para cualquier otra cosa por SFTP usa `servidor.ps1`; no escribas comandos `sftp` a mano.** Ejemplo:
+  `powershell -NoProfile -ExecutionPolicy Bypass -File servidor.ps1 subir config/mobcontrol.toml`
+  - Las rutas del servidor son relativas a su raíz. `subir` toma el archivo de la instancia si no das
+    otro origen (`subir <ruta> <archivo local>`), deja el anterior como `<ruta>.<fecha>.bak` y verifica el hash.
+  - No sube `.jar` a `mods/` (eso es de `sincronizar-servidor`) ni borra nada.
+  - Una ejecución a la vez: el hosting corta las conexiones seguidas, y el script ya reintenta solo.
 - Credenciales y registro en `%USERPROFILE%\.megaserver`, fuera del repo. No las muestres ni las copies aquí.
 - `files-server/` es la copia local de la primera instalación; no se actualiza sola.
 

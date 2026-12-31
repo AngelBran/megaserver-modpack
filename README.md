@@ -16,6 +16,7 @@ Si ya tenías una instancia, usa esta nueva y copia tu carpeta `saves` si la nec
 3. Reinicia el servidor desde el panel: `publicar-pack.cmd` también le sincroniza los mods.
 
 Para sincronizar solo el servidor, usa `sincronizar-servidor.cmd`. No sincroniza configs.
+Para subir una config de la instancia al servidor: `servidor.cmd subir config/archivo.toml`.
 
 `tools/packwiz.exe` no se sube al repo. Se descarga de
 <https://nightly.link/packwiz/packwiz/workflows/go/main>.
