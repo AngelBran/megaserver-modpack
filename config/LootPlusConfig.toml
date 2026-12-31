@@ -1,0 +1,181 @@
+
+[LootPlus]
+	#If true, enables the dropping of loot bags.
+	LootBagDropping = true
+	#The base chance of a loot bag even spawning. (Best kept at 100.)
+	BaseChance = 100.0
+	#If true, bosses will drop loot bags. (100% drop rate)
+	BossLootBags = true
+
+[LootBagDropRate]
+	#Chance of getting a common loot bag.
+	CommonLootBagDropChance = 60.0
+	#Chance of getting a uncommon loot bag.
+	UncommonLootBagDropChance = 15.0
+	#Chance of getting a rare loot bag.
+	RareLootBagDropChance = 10.0
+	#Chance of getting a epic loot bag.
+	EpicLootBagDropChance = 5.0
+
+["Loot Bag Drops"]
+
+	["Loot Bag Drops"."Boss Loot Bag Drops"]
+		#Most Common
+		Drop_1 = "refinedstorage:advanced_processor"
+		Drop_1_Chance = 100.0
+		#Minimum Amount Dropped
+		Drop_1_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_1_Max = 2.0
+		Drop_2 = "refinedstorage:64k_storage_disk"
+		Drop_2_Chance = 40.0
+		#Minimum Amount Dropped
+		Drop_2_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_2_Max = 1.0
+		Drop_3 = "refinedstorage:wireless_grid"
+		Drop_3_Chance = 25.0
+		#Minimum Amount Dropped
+		Drop_3_Min = 1.0
+		Drop_4 = "refinedstorage:network_card"
+		Drop_4_Chance = 15.0
+		#Minimum Amount Dropped
+		Drop_4_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_4_Max = 1.0
+		#Most Rare
+		Drop_5 = "waystones:bound_scroll"
+		Drop_5_Chance = 10.0
+		#Minimum Amount Dropped
+		Drop_5_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_5_Max = 1.0
+
+	["Loot Bag Drops"."Common Loot Bag Drops"]
+		#Most Common
+		Drop_1 = "refinedstorage:quartz_enriched_iron"
+		Drop_1_Chance = 100.0
+		#Minimum Amount Dropped
+		Drop_1_Min = 2.0
+		#Maximum Amount Dropped
+		Drop_1_Max = 4.0
+		Drop_2 = "refinedstorage:silicon"
+		Drop_2_Chance = 40.0
+		#Minimum Amount Dropped
+		Drop_2_Min = 2.0
+		#Maximum Amount Dropped
+		Drop_2_Max = 4.0
+		Drop_3 = "thermal:invar_ingot"
+		Drop_3_Chance = 25.0
+		#Minimum Amount Dropped
+		Drop_3_Min = 1.0
+		Drop_4 = "thermal:tin_ingot"
+		Drop_4_Chance = 15.0
+		#Minimum Amount Dropped
+		Drop_4_Min = 2.0
+		#Maximum Amount Dropped
+		Drop_4_Max = 4.0
+		#Most Rare
+		Drop_5 = "immersiveengineering:ingot_aluminum"
+		Drop_5_Chance = 10.0
+		#Minimum Amount Dropped
+		Drop_5_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_5_Max = 2.0
+
+	["Loot Bag Drops"."Uncommon Loot Bag Drops"]
+		#Most Common
+		Drop_1 = "thermal:electrum_ingot"
+		Drop_1_Chance = 100.0
+		#Minimum Amount Dropped
+		Drop_1_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_1_Max = 3.0
+		Drop_2 = "refinedstorage:1k_storage_part"
+		Drop_2_Chance = 40.0
+		#Minimum Amount Dropped
+		Drop_2_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_2_Max = 1.0
+		Drop_3 = "immersiveengineering:ingot_constantan"
+		Drop_3_Chance = 25.0
+		#Minimum Amount Dropped
+		Drop_3_Min = 1.0
+		Drop_4 = "mysticalagriculture:inferium_essence"
+		Drop_4_Chance = 15.0
+		#Minimum Amount Dropped
+		Drop_4_Min = 2.0
+		#Maximum Amount Dropped
+		Drop_4_Max = 6.0
+		#Most Rare
+		Drop_5 = "integrateddynamics:variable"
+		Drop_5_Chance = 10.0
+		#Minimum Amount Dropped
+		Drop_5_Min = 2.0
+		#Maximum Amount Dropped
+		Drop_5_Max = 6.0
+
+	["Loot Bag Drops"."Rare Loot Bag Drops"]
+		#Most Common
+		Drop_1 = "refinedstorage:basic_processor"
+		Drop_1_Chance = 100.0
+		#Minimum Amount Dropped
+		Drop_1_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_1_Max = 1.0
+		Drop_2 = "refinedstorage:1k_storage_disk"
+		Drop_2_Chance = 40.0
+		#Minimum Amount Dropped
+		Drop_2_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_2_Max = 1.0
+		Drop_3 = "immersiveengineering:ingot_steel"
+		Drop_3_Chance = 25.0
+		#Minimum Amount Dropped
+		Drop_3_Min = 1.0
+		Drop_4 = "mysticalagriculture:prosperity_shard"
+		Drop_4_Chance = 15.0
+		#Minimum Amount Dropped
+		Drop_4_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_4_Max = 3.0
+		#Most Rare
+		Drop_5 = "refinedstorage:speed_upgrade"
+		Drop_5_Chance = 10.0
+		#Minimum Amount Dropped
+		Drop_5_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_5_Max = 1.0
+
+	["Loot Bag Drops"."Epic Loot Bag Drops"]
+		#Most Common
+		Drop_1 = "refinedstorage:improved_processor"
+		Drop_1_Chance = 100.0
+		#Minimum Amount Dropped
+		Drop_1_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_1_Max = 1.0
+		Drop_2 = "refinedstorage:16k_storage_disk"
+		Drop_2_Chance = 40.0
+		#Minimum Amount Dropped
+		Drop_2_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_2_Max = 1.0
+		Drop_3 = "immersiveengineering:ingot_silver"
+		Drop_3_Chance = 25.0
+		#Minimum Amount Dropped
+		Drop_3_Min = 1.0
+		Drop_4 = "integrateddynamics:logic_director"
+		Drop_4_Chance = 15.0
+		#Minimum Amount Dropped
+		Drop_4_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_4_Max = 1.0
+		#Most Rare
+		Drop_5 = "refinedstorage:crafting_upgrade"
+		Drop_5_Chance = 10.0
+		#Minimum Amount Dropped
+		Drop_5_Min = 1.0
+		#Maximum Amount Dropped
+		Drop_5_Max = 1.0
+

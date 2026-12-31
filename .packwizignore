@@ -1,0 +1,7 @@
+/tools/
+/amigos/
+/*.ps1
+/*.cmd
+/README.md
+/.gitattributes
+/.gitignore

@@ -1,0 +1,24 @@
+filename = 'jeiworldgen-forge-1.20.1-1.4.5.jar'
+name = 'JEI / REI / EMI WorldGen'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'jeiworldgen-forge-1.20.1-1.4.5.jar'
+
+[download]
+hash = '191d8f3f59a5895c6d38545116b1db3706071af7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8897764
+project-id = 1509527
+
+[[x-prismlauncher-dependencies]]
+addonId = '310111'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'

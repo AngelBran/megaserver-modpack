@@ -1,0 +1,62 @@
+#######################################################################################################################
+# Mob Control Config (versionado en game-config/mob_control/, aplicado con sync-mob-config)
+# Referencia completa de parametros: ver la plantilla que genera el mod en config/mobcontrol.toml
+# (copia respaldada en mods-config/ si existe).
+# NOTE: Las reglas se evaluan de arriba abajo; la primera que coincide gana.
+#######################################################################################################################
+
+[general]
+debug=false
+use-generation-check=false
+
+#######################################################################################################################
+# Add your custom rules below the next line
+#######################################################################################################################
+
+# --- Bloqueo total: mobs cuyos drops ya se generan con Mystical Agriculture ---
+# (reemplaza al datapack mob_spawn_control). type="block" tambien cubre spawners de mazmorra.
+# Para bloquear otro mob, agregalo a esta lista.
+[[mob]]
+name=[
+  "minecraft:zombie",
+  "minecraft:zombie_villager",
+  "minecraft:husk",
+  "minecraft:drowned",
+  "minecraft:skeleton",
+  "minecraft:stray",
+  "minecraft:creeper",
+  "minecraft:spider",
+  "minecraft:cave_spider"
+]
+# Primero se permiten los /summon (los usa El Cobrador de banco_prestamos con husk y
+# zombie_villager); reglas first-match-wins, asi que esto va antes del bloqueo.
+[[mob.rule]]
+type="command"
+dimension=["minecraft:overworld"]
+
+[[mob.rule]]
+type="block"
+dimension=["minecraft:overworld"]
+
+# --- Reduccion de spawn: hostiles restantes del Overworld ---
+# AJUSTE: run = % de probabilidad de que un spawn natural ocurra (100 = vanilla).
+[[mob]]
+name=[
+  "minecraft:enderman",
+  "minecraft:witch",
+  "minecraft:slime",
+  "minecraft:phantom"
+]
+[[mob.rule]]
+type="natural"
+run=40
+dimension=["minecraft:overworld"]
+
+#######################################################################################################################
+# Add your custom rules above the previous line
+#######################################################################################################################
+# Allow all by default. You can change "all" to "block" to block mobs by default.
+[[mob]]
+name="*"
+[[mob.rule]]
+type="all"

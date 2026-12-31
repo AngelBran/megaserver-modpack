@@ -1,0 +1,21 @@
+filename = 'piggyback-forge-1.20.1-1.1.1.jar'
+name = 'Piggyback'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Forge 1.20.1] Piggyback v1.1.1'
+
+[download]
+hash = 'a2dc09f2fbc973f301782bd6c09926315884a2cf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 7166631
+project-id = 1241247
+
+[[x-prismlauncher-dependencies]]
+addonId = '1209568'
+type = 'REQUIRED'

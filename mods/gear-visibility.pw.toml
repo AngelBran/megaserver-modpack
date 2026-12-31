@@ -1,0 +1,18 @@
+filename = 'gear-visibility-0.8.2-mc1.20.1-forge.jar'
+name = 'Gear Visibility'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'gear-visibility-0.8.2-mc1.20.1-forge.jar'
+
+[download]
+hash = '989da8ed9b9d9965e5dce4c4fcf60c56cb2ce74a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 10173830
+project-id = 1845302

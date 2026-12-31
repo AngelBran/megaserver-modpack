@@ -1,0 +1,20 @@
+filename = 'torch-bandolier-1.20.1-1.10.0.jar'
+name = 'Torch Bandolier'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'torch-bandolier-1.20.1-1.10.0.jar'
+
+[download]
+hash = '3f5a0be5eaa5106d45faf503ff1f19b314e41a0e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 4587731
+project-id = 299337
+
+[[x-prismlauncher-dependencies]]
+addonId = '242998'
+type = 'REQUIRED'

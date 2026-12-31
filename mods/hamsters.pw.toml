@@ -1,0 +1,20 @@
+filename = 'hamsters-forge-1.0.3-1.20.1.jar'
+name = 'Hamsters Plus Lite'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Hamsters 1.0.3 (Forge 1.20.1)'
+
+[download]
+hash = '9926bb85531bc5db1e7621de135896e4b928f3e5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 5121305
+project-id = 952435
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'

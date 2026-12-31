@@ -1,0 +1,12 @@
+name = "MegaServer 2"
+version = "2026.12.30-2002"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "93f45963c25f964bcc6ef8ec2d8ee69ca133a2105f3b90061addcaf2210aca35"
+
+[versions]
+forge = "47.4.10"
+minecraft = "1.20.1"
