@@ -8,7 +8,7 @@
 	#Range: > 1
 	essenceAppleDuration = 180
 	#Can tier 6 crops be fertilized using Mystical Fertilizer or Fertilized Essence?
-	fertilizableTier6Crops = true
+	fertilizableTier6Crops = false
 	#The percentage chance that a Wither will drop a Withering Soul when killed.
 	#Range: 0.0 ~ 1.0
 	witheringSoulChance = 0.35

@@ -7,13 +7,13 @@
 	DRAWER_CONTROLLER_LINKING_RANGE = 16
 	#Every how many ticks the drawer upgrades will work
 	#Range: > 1
-	UPGRADE_TICK = 2
+	UPGRADE_TICK = 4
 	#How many items the pulling upgrade will try to pull
-	UPGRADE_PULL_ITEMS = 8
+	UPGRADE_PULL_ITEMS = 4
 	#How much fluid (in mb) the pulling upgrade will try to pull
 	UPGRADE_PULL_FLUID = 500
 	#How many items the pushing upgrade will try to pull
-	UPGRADE_PUSH_ITEMS = 8
+	UPGRADE_PUSH_ITEMS = 4
 	#How much fluid (in mb) the pushing upgrade will try to pull
 	UPGRADE_PUSH_FLUID = 500
 	#How many items the collector upgrade will try to pull

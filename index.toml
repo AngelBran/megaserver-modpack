@@ -2,12 +2,12 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/InventoryHUD/curios.json"
-hash = "ab6f8b3fa741fe4adca4669d88ee0414d4d81e45f31cf5d1ba95d2fd0314db88"
+hash = "de5deac0c1972a544038ff82bf058ff63ec57b09e6c3fcbcb827f2b542a4b5b9"
 preserve = true
 
 [[files]]
 file = "config/LootPlusConfig.properties"
-hash = "03f4eb1e2f32ec1b795ada47663b33a0066f14e93b40b66f893e861c01ecfd5b"
+hash = "080e7da4c46ffd5efd924f20fe7b3e44aaaba4497359d7692f44e89089213e0d"
 
 [[files]]
 file = "config/LootPlusConfig.toml"
@@ -41,7 +41,7 @@ hash = "23159b1ed8215bf862ac954057c7d969bb2579cca29222ef09634f6dba5b8f56"
 
 [[files]]
 file = "config/apotheosis/adventure.cfg"
-hash = "2da604287b0d6af4506723fa83d38b87bcf8834940c7cac81a459eb2e8ad8daf"
+hash = "7b54f56cbe519e32d1dbaa4d20e7ef73db957505f99f495df6362d0687753f3e"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
@@ -69,7 +69,7 @@ hash = "41cbb8ec035cdefaf47ca7ca71187b41eb8ce67905f825cc05e3c8dd8ba2702e"
 
 [[files]]
 file = "config/apotheosis/spawner.cfg"
-hash = "6d74dc2f55b4856339536d0c8240fe18d9a787217f5b02bb412aec12dcefc20a"
+hash = "40913dd340992cb232ed886157673decf3a02a0faa28bb05caf55906da4f7f79"
 
 [[files]]
 file = "config/apotheosis/village.cfg"
@@ -103,7 +103,7 @@ hash = "069c794385b6ddcaa7c1753abea1eabf7b75b4151978d1baaafe19298c2f6c36"
 
 [[files]]
 file = "config/chunkloaders-common.toml"
-hash = "f3b3a6e47d74708af7df423876feaaffce148401fa51cac067fa0c85185908fa"
+hash = "2f6fa37160d69d23a8c7ee0d2e8cf598892195b2af98825f8ead848bf57dfdff"
 
 [[files]]
 file = "config/cofh_core-client.toml"
@@ -188,7 +188,7 @@ preserve = true
 
 [[files]]
 file = "config/enchantinginfuser-server.toml"
-hash = "e4818dd2076725619b4f0cc3204835828841bf168cc1d69468c4367d0f52e930"
+hash = "aded09f3ffded3c61044262fb5c2eaf9df2669aaf88d04b2e4f38074e5d6c34e"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -225,7 +225,7 @@ preserve = true
 
 [[files]]
 file = "config/functionalstorage/functionalstorage-common.toml"
-hash = "1a2002a1be6dcf718ac2221b1515f90f17ad3229d252b585fd79b61414cadfe1"
+hash = "7448d9dae7478701324882d390f632a7b32dd9ae1a5fd07770ad12b2b70c1972"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -242,7 +242,7 @@ hash = "728dcca3a45c8350e379078da02812cca77acb7e7a2d36011ddf5fe861b29bdb"
 
 [[files]]
 file = "config/industrialforegoing/machine-agriculture-husbandry.toml"
-hash = "428acab076a5d704dad27dbb57bf930f957fe2b7a2e518a578154843f5afd9ec"
+hash = "484134b6eb217dd86b2673dff189ff66cc95cb5c0f00c8a043a59a19f9d11446"
 
 [[files]]
 file = "config/industrialforegoing/machine-core.toml"
@@ -250,15 +250,15 @@ hash = "99793f055a9ada10ee5867d6adfa2d94d167a32715ed021afa9c4d0ed0d43f4a"
 
 [[files]]
 file = "config/industrialforegoing/machine-generator.toml"
-hash = "d52e7694a2ca779cca21b82a12f7a2b51aef19a9a17fbe8f070e102520b5106a"
+hash = "e9084cb592caa6318f721c31c521c657ea689b56ccb0508fc8c81cdbe9a503cc"
 
 [[files]]
 file = "config/industrialforegoing/machine-misc.toml"
-hash = "5638144c85741b0ceb572835d55065d5951af255ab05a2f9648a884f1ef5b01b"
+hash = "a938f14316972cfed37a9f1fff2a289fe5ae5e7eaaeeef352a902541c5974148"
 
 [[files]]
 file = "config/industrialforegoing/machine-resource-production.toml"
-hash = "b54721666b88de06f117f2bc94188db400a5ebf3dcc7a124eea2a8e3f20d7f44"
+hash = "4795ab211cd8334c3a468ab26843d6f124333bea34871c1f50bb8cbc92221e4e"
 
 [[files]]
 file = "config/integratedcrafting-common.toml"
@@ -412,6 +412,11 @@ hash = "e868584e6a4a1388e02605ea8407b5092013b30dbb2a8e40518ef488dbead2ea"
 preserve = true
 
 [[files]]
+file = "config/jei/server/world/default/jei-server.ini"
+hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
+preserve = true
+
+[[files]]
 file = "config/jeiworldgen-client.json"
 hash = "9633d5253c133a259da3aa04a1eb1fbcff35fcc5e8cd3a99ca160a1d4e876ca1"
 preserve = true
@@ -478,7 +483,7 @@ hash = "6850ea8010585dece008d084f155fd27aaa796171f979b99fd3b811ab685c379"
 
 [[files]]
 file = "config/lootplus-menu.toml"
-hash = "9a0d4d71000ae37bd45bbe217a6e0a3923e68f075c20c3675e16579065dc87dd"
+hash = "e07583e2a997022faeea3feb52f1100355418852fbdb3d38afb650781c3a7109"
 
 [[files]]
 file = "config/lootr-client.toml"
@@ -505,7 +510,7 @@ hash = "1026a803b051ffe9c54571d5a88a6bafecf741d73be202d9c75474ccbd87ecd2"
 
 [[files]]
 file = "config/mysticalagradditions-common.toml"
-hash = "ff4cf80f41009c703c645f51c6b7d7d61185a138fd4df440d792697a8e7d0164"
+hash = "d9d82c05b2c9fa0ceabd68cf4f9fbe59fed92320d3c195a63b14172c8d9145a2"
 
 [[files]]
 file = "config/mysticalagriculture-client.toml"
@@ -514,7 +519,7 @@ preserve = true
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
-hash = "7f5f55338f89eea9df4dbf02344856946beb700f4db74fd06eb0bf802db2ba91"
+hash = "33edb60bf8bfa201030601b89d96b81decc52af6d80307ca1bd43263aeb5db01"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -527,7 +532,7 @@ hash = "194ada47b209c03eb48329db2058c478b478e9eb59ee3a2277d2dabaf1d1de0a"
 
 [[files]]
 file = "config/pmmo-client.toml"
-hash = "1c5c7b8d4ee628c3d5ed540ef7aa98536eba4027ea45dc33459d0d0fbe21c2df"
+hash = "0fb127646d534a59044c89abad8f9dd0e2c1605e484fe04959ab4a6341882e57"
 preserve = true
 
 [[files]]
@@ -554,7 +559,7 @@ preserve = true
 
 [[files]]
 file = "config/rsrequestify-common.toml"
-hash = "ade0bb87007139a531bf5783d1ed1167d004e308a8aa4b1e3ba1b1a546a94a7f"
+hash = "dd9d58eb53802e7d5192f347b50fea11d50289fc35f763c0a9268c87c73154e6"
 
 [[files]]
 file = "config/scannable-client.toml"
