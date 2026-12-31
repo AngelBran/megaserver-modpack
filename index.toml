@@ -6,6 +6,10 @@ hash = "de5deac0c1972a544038ff82bf058ff63ec57b09e6c3fcbcb827f2b542a4b5b9"
 preserve = true
 
 [[files]]
+file = "config/LootPlusConfig.properties"
+hash = "03f4eb1e2f32ec1b795ada47663b33a0066f14e93b40b66f893e861c01ecfd5b"
+
+[[files]]
 file = "config/LootPlusConfig.toml"
 hash = "89f0d2fbf01a31f7eb749b7f94d7a5b95f6bfc2fcc6b290794538d46160fdf43"
 
@@ -81,6 +85,10 @@ file = "config/assortedtools-common.toml"
 hash = "af965c2fdfaf01faa646d2f75648c979f7ca7fafe1007397632ffce3af7cf7ea"
 
 [[files]]
+file = "config/attributefix.json"
+hash = "486eba9f941ad364aa78771f1ad25999aecb77a9460a9b7896e816849ef8d32f"
+
+[[files]]
 file = "config/attributeslib.cfg"
 hash = "d263933ee4b13ea18ca743e8648d0cf2bc0f69a7d8c3f0e55829d9597d8c0c62"
 
@@ -95,7 +103,7 @@ hash = "069c794385b6ddcaa7c1753abea1eabf7b75b4151978d1baaafe19298c2f6c36"
 
 [[files]]
 file = "config/chunkloaders-common.toml"
-hash = "6162338e87a02550022f494ad6a7beb8b9b1ce1b32ec34b41478dde8c5881508"
+hash = "f3b3a6e47d74708af7df423876feaaffce148401fa51cac067fa0c85185908fa"
 
 [[files]]
 file = "config/cofh_core-client.toml"
@@ -309,6 +317,46 @@ hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
 preserve = true
 
 [[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
+
+[[files]]
+file = "config/jei/client/jei-client.ini"
+hash = "ac79ada512769bcba1740e787333c50742c19c8d1c8d92b583460bbf5e0f63ea"
+preserve = true
+
+[[files]]
+file = "config/jei/client/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+preserve = true
+
+[[files]]
+file = "config/jei/client/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+preserve = true
+
+[[files]]
+file = "config/jei/client/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
+
+[[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
 hash = "dcec3cba46b8c118b3757aa93ba965159066ba2e2e99bda9c0e8008b546c6a7f"
 preserve = true
@@ -365,6 +413,11 @@ file = "config/l2_configs/l2damagetracker-common.toml"
 hash = "1c463140aa15bb43e2e47095eaca771af48f295f6f1e522ecb60aa8da370b347"
 
 [[files]]
+file = "config/l2_configs/l2itemselector-client.toml"
+hash = "9abf51fc1632b1369ef4562fa8f6912cd74c709ed418f437dd372a554477e2f6"
+preserve = true
+
+[[files]]
 file = "config/l2_configs/l2library-client.toml"
 hash = "422c3bc86a61d9f71fe51255afcf123cb8a107a727df8c295c516bd9cdfc35fa"
 preserve = true
@@ -404,6 +457,10 @@ file = "config/lootintegrations.json"
 hash = "6850ea8010585dece008d084f155fd27aaa796171f979b99fd3b811ab685c379"
 
 [[files]]
+file = "config/lootplus-menu.toml"
+hash = "9a0d4d71000ae37bd45bbe217a6e0a3923e68f075c20c3675e16579065dc87dd"
+
+[[files]]
 file = "config/lootr-client.toml"
 hash = "4e37c085446f2a5be3a3cc4765ffc9657e71473245574c3e398c64fef07615a0"
 preserve = true
@@ -415,6 +472,11 @@ hash = "c056a537b6cbc9cf4c49f29ec98480537a68932e412f7c5dbd7f0a70bee69ce4"
 [[files]]
 file = "config/mcjtylib-client.toml"
 hash = "d1e8040321a75d58a472dec80d22df4010ea5965e2e73dee1ddc28e2ff69cf36"
+preserve = true
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
 preserve = true
 
 [[files]]
@@ -451,6 +513,10 @@ preserve = true
 [[files]]
 file = "config/pmmo-common.toml"
 hash = "9c2f8050cdac1edd999d9d70c15b77bdb04cb4b3300aa7a300c44422accc4d7d"
+
+[[files]]
+file = "config/prosperityaddon-common.toml"
+hash = "686bab5798fe9c888bb2ffa96998f775aeb85985939357ad2c5cf892726f001f"
 
 [[files]]
 file = "config/puffish_skills/config.json"
@@ -490,7 +556,7 @@ preserve = true
 
 [[files]]
 file = "config/sophisticatedcore-common.toml"
-hash = "72ec62241c999f200ac7f89170a26a20eff9548cef0beecab12eb3fd86d36391"
+hash = "e4ab452d5368aa579fbe09885ed7303d35acf78a2a160d89315a1d0c1e93f906"
 
 [[files]]
 file = "config/thermal-client.toml"
@@ -595,8 +661,13 @@ hash = "d7cc65da51a7398266b2defd2adf27c7ebcf8c71cce0f39a5bbf20ded7b8dd93"
 metafile = true
 
 [[files]]
+file = "mods/attributefix.pw.toml"
+hash = "94e806190c4aa92429b5b7748d876526bfd6ef3923b98e3be17ecc8d6c7f9f72"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
-hash = "8e85dac4284cbc800c748774153d37c10582de43b76a1c602a7f89e23fd78514"
+hash = "f3c79780f786b982e9ce5ca034941bf8fcab27fa4f111653382eca68013800a5"
 metafile = true
 
 [[files]]
@@ -626,12 +697,12 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "0570e9bce1caffcc3886aa4c682ba780266b32145bb314da55b80e86edb8a258"
+hash = "4df6c6ce846f104a146d74b746d86310acded34b74c35631e77d32701fd47132"
 metafile = true
 
 [[files]]
 file = "mods/chunk-loaders.pw.toml"
-hash = "9d9c56870f255f3df5076e99ab50db136c3486c6f36ad442542832bd60008f66"
+hash = "71e79499d76257b6b2f86e974795126e69395e5c521cbdfee7b48b04565e3d15"
 metafile = true
 
 [[files]]
@@ -641,7 +712,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "50b7561ccdf315017540fb2503d828d5d78edd4a88a761d3ac270dce1338cb54"
+hash = "7a86c5f6318dccb350ab5cb2ff2c8338f93524f43c0bcc482f906ffc7f4da2c1"
 metafile = true
 
 [[files]]
@@ -676,7 +747,7 @@ metafile = true
 
 [[files]]
 file = "mods/cupboard.pw.toml"
-hash = "fa89780c11d42bd0e3dffb83927943e2add53d185aa7834d76bd7b60e963015c"
+hash = "8f368557c4555d2f82f53e16d64a8d7b4afc7dcad8e8d9f7463fe91e2dc5c0a1"
 metafile = true
 
 [[files]]
@@ -686,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/cyclops-core.pw.toml"
-hash = "d410580544350ec4dba63a16a13c80b4cb2e1018bdce52f5a007224c9f5420f2"
+hash = "8e49ef02a3b7d0636e96bc85f90c7f8f0c55174de9961c7c79031b1cac1b38c1"
 metafile = true
 
 [[files]]
@@ -736,7 +807,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "3b048c37b5e514effdf67d5e8193915ab0d64c5b3061f2447ee3b1a39ae53c80"
+hash = "afa88cd17669eeb5cd80d01d325ef3f8bd0382b9e9ea8fffe557c5ac42cb4219"
 metafile = true
 
 [[files]]
@@ -751,7 +822,7 @@ metafile = true
 
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
-hash = "d212473c005120caa9aae65d5919ea31790fd78860b008ccf7cfd85a7ddfea64"
+hash = "f320155579f545ccc8d92eb8ead8506d70d946d74f73ff9d49385668e0ec7248"
 metafile = true
 
 [[files]]
@@ -761,17 +832,17 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-crafting.pw.toml"
-hash = "92e456add3b6c00cbddc11f71d1363b3b93342712f2fa50c67fdbb8af099ff47"
+hash = "1464a5a9080cb190f35a36a8dc64158f484f459469d82d3cbaf275f4851d27d9"
 metafile = true
 
 [[files]]
 file = "mods/integrated-dynamics.pw.toml"
-hash = "a9974172acb418e91b28a05807f975c8ffd17aabfda11f260c371ffb3cab9537"
+hash = "98cb5eefb528a26d25ddfc9978c165424751009cd679e6f3dda4e906492cf509"
 metafile = true
 
 [[files]]
 file = "mods/integrated-tunnels.pw.toml"
-hash = "bf4fa902edde817350d2a3f733e02a9318c96aca582baa963b08c59176f03560"
+hash = "bb66d7b210dbf6f9a129c34b556152ef854f624306689e5f56f282baa5230c0f"
 metafile = true
 
 [[files]]
@@ -786,7 +857,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "0bc1e3337c937ef4400e9785e5f6f8c543798778b7012bd68ed9c8337abf3525"
+hash = "05762d661abadd07a404ac57c49aca69241d92afd7060b8f83cacecbda67e7a3"
 metafile = true
 
 [[files]]
@@ -796,12 +867,12 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "bbc872f36dedf6ff4fd477efd804212438b1d25bb43ae92972c4e51b57b54d27"
+hash = "ce85e05bb39845f48a0077a9b06d1514dd615486e8ccec5a12245672d57a44df"
 metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "121c1832b139f04ce049721d4b1607e3d5095901640bcbc871ac1b21e5e22ca0"
+hash = "b49bf838ad1777307641d88c69f7343f087d540629379ae3b2ea6eeefdf61f0f"
 metafile = true
 
 [[files]]
@@ -820,17 +891,12 @@ metafile = true
 
 [[files]]
 file = "mods/l2library.pw.toml"
-hash = "2b9fa422d802ce15d0945f698e805c0f35feb08738f42d1ef8019c2fff79b8db"
+hash = "30951333a0b174f566e053668c56badaab7b8fa0ee33598336c8a45c66ac8510"
 metafile = true
 
 [[files]]
 file = "mods/libipn.pw.toml"
 hash = "34b7ebfa86fb49316ac3ad5d27f386267186329441c346296b7ef51c9c081aee"
-metafile = true
-
-[[files]]
-file = "mods/loot-bags-plus.pw.toml"
-hash = "f167ba60ca5ff328f5ba0b5332e75cc813c35b34619a1e781117d938462e8c49"
 metafile = true
 
 [[files]]
@@ -840,7 +906,12 @@ metafile = true
 
 [[files]]
 file = "mods/loot-integrations.pw.toml"
-hash = "1510d0336eb9aa7b152549ba5ac2a851d5add551eb68e02110a2b0b1d54901cc"
+hash = "56d86a6876ef4f78249683f887b8d0712b62e9818ce3aa056ed63f255443dc9c"
+metafile = true
+
+[[files]]
+file = "mods/loot-plus.pw.toml"
+hash = "ad532b184dc67d7f6df895de429f28ab2e297c1f69ef86ee8d7baf35d49dd041"
 metafile = true
 
 [[files]]
@@ -850,7 +921,12 @@ metafile = true
 
 [[files]]
 file = "mods/mcjtylib.pw.toml"
-hash = "38af16f475f30e7933fbf0b36b22200ecd7d9acb7df0092ad479d1cb37cd3b3f"
+hash = "8d6d2b0b5216105109f7990f6c708faa97f2b9b0e5dfe0482f7d5f26d7113bd4"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "f40abc1626b7d142d96942dcbb3772f2dcfbf1637c743f8e79d6069a39a2c002"
 metafile = true
 
 [[files]]
@@ -875,7 +951,7 @@ metafile = true
 
 [[files]]
 file = "mods/openblocks-elevator.pw.toml"
-hash = "bf24c79c29dfacbe1e92527399077bb31e5e8cd150ef13bc823dae669874fb4a"
+hash = "3347150b6643f4e8bcd3dacc7495adcc630449b48205cd5445bbcffe36b24e20"
 metafile = true
 
 [[files]]
@@ -905,12 +981,12 @@ metafile = true
 
 [[files]]
 file = "mods/prosperity-shard-seed.pw.toml"
-hash = "fb9dac542b4b726608862a05f948b4e0c33e6d6b7b3be6d841a13e4f91f86b25"
+hash = "145479fe957137137b180ad395756529b03b2c8b3e84d4d45ad1f3f64780c73e"
 metafile = true
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
-hash = "eb21ff28b3142927404aed64fd67414cc6ef821c2314680aa61210f9393060ea"
+hash = "8f83697d1c9ac84f8584fd0a8382635678658a0415b2adfeb58cca930ae5f64b"
 metafile = true
 
 [[files]]
@@ -930,7 +1006,7 @@ metafile = true
 
 [[files]]
 file = "mods/rftools-base.pw.toml"
-hash = "4df87dc41453a6db7eac580982c19fb86f80feedf370357def6bfcb346516674"
+hash = "c0f39e2338cdae7986f3e9b901dba3f2bf67de9ab4d0ca650561bb0412a22ff6"
 metafile = true
 
 [[files]]
@@ -955,22 +1031,22 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "debd730e9468f74f589a0227bdd82a76cf8be43321098e6e858b54772a6cf5c5"
+hash = "e0a6b164fa625dc0736404fc19131b49fed7ae9fef4d8e1435831b6966071bef"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "341ba64d542da8e1c7082b191d9f41c2c3837f35a0c506ed28c88699913fbf7c"
+hash = "fa598b07ae458a8f2f4bfd8e55fa899ef1605b84c3509121e141628635303006"
 metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "cb2376b82c4247ee7fd0659b40671a038674fde2f5361b53b856ddd1a8dbe10a"
+hash = "a5491812d7aee9663bfd53f780dcb003f38106948a36622b4e6cca60c19fd6ca"
 metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "ee258bf9024cdfa3d6ee2a0ed51c649600946c81f83672b70eeea7c11468df25"
+hash = "e14ca397d635ed460d95f0db6f6628f615962b7d953d3846107f3d930d9a7b52"
 metafile = true
 
 [[files]]
@@ -990,7 +1066,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "16d6451f46d0c9c858bb7e3e9f26a29700d1351b0c1071fe92a09af863141aa7"
+hash = "0ada59178a5e73b842fbd3577576f64fa62d0026cdc772417c3199165eca0d30"
 metafile = true
 
 [[files]]
@@ -1000,7 +1076,7 @@ metafile = true
 
 [[files]]
 file = "mods/trash-cans.pw.toml"
-hash = "9262b085cf9440ca75bd09123a905e5bc7c79c0d1f4b72c696f4da700be5a6af"
+hash = "d31bf7f0e2e04d1a3f0667d46575b99c6123f8abd1527fd1209794916076fee7"
 metafile = true
 
 [[files]]

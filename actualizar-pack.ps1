@@ -14,7 +14,7 @@ $PackUrl   = 'https://raw.githubusercontent.com/AngelBran/megaserver-modpack/mai
 $Excluir = @(
     'config/resourceful-config-web.json'      # contiene una contrasena
     'config/touhou_little_maid/sites/*'       # claves de API
-    'config/backups/*', 'config/*/backups/*', '*.bak'
+    'config/backups/*', 'config/*/backups/*', '*.bak', '*.bak.*'
     'config/jeiworldgen-*.dat', 'config/embeddium-fingerprint.json'
     'config/etf_warnings.json', 'config/almostunified/debug.json'
     'config/jei/world/*', 'config/inventoryprofilesnext/*/*'
@@ -25,7 +25,7 @@ $Preservar = @(
     '*-client.toml', '*-client.json', '*-client.jsonc', 'config/jei/*', 'config/jade/*'
     'config/embeddium-*', 'config/inventoryprofilesnext/*', 'config/InventoryHUD/*'
     'config/MouseTweaks.cfg', 'config/emotecraft*', 'config/entity_*_features.json'
-    'config/bridgingmod.json', 'config/yacl.json5'
+    'config/bridgingmod.json', 'config/yacl.json5', 'config/mezz_config/*'
 )
 
 # Mods que CurseForge no deja descargar automaticamente (project-id).

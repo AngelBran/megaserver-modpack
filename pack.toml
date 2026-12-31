@@ -1,11 +1,11 @@
 name = "MegaServer 2"
-version = "2026.12.30-2023"
+version = "2026.12.30-2036"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e90ecbd87ca958b5e86d98696947b82b7805962c2e392b586f3b663c40932f5f"
+hash = "ad648547a270a488f5b8379960f45421b70b6520578df1e818f4075e16867b74"
 
 [versions]
 forge = "47.4.10"

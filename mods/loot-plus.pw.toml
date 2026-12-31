@@ -1,0 +1,19 @@
+filename = 'lootplus-forge-1.20.1-1.1.14.jar'
+name = 'Loot+'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.14'
+
+[download]
+hash = 'f6e32bd9b782d69d482eddef29259cec125838ad944c2c7e7486bc0b03588b05dcb1b8452cc1058ef810940a1d35559f72f73c1678825f72aff27374eb10341c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/HXHLSNPN/versions/Qs2URwPS/lootplus-forge-1.20.1-1.1.14.jar'
+
+[update.modrinth]
+mod-id = 'HXHLSNPN'
+version = 'Qs2URwPS'

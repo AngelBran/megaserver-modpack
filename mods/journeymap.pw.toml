@@ -1,18 +1,19 @@
-filename = 'journeymap-forge-1.20.1-6.0.6.jar'
-name = 'JourneyMap'
+filename = 'journeymap-forge-1.20.1-6.0.10.jar'
+name = 'Journeymap'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'journeymap-1.20.1-6.0.6+forge'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'journeymap-1.20.1-6.0.10+forge'
 
 [download]
-hash = 'a3d9009272c0e22d6057a7e5fbed1bfa17a4dea7'
+hash = 'dd7e9196f266c8f0c8c01dbe29e6c883ecf31adf'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 8923662
+file-id = 10743978
 project-id = 32274
 
 [[x-prismlauncher-dependencies]]

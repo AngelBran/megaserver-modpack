@@ -1,18 +1,19 @@
-filename = 'prosperityaddon-1.0.0-1.20.1.jar'
-name = 'Prosperity Shard Seed'
+filename = 'prosperityaddon-1.1.0-1.20.1.jar'
+name = 'Prosperity Shard Seed Addon'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '	Prosperity Shard Seed (1.20.1)'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Prosperity Shard Seed (1.20.1)'
 
 [download]
-hash = 'dec2a5f596abc541bf4f87095b54fa1e49717707'
+hash = '6fb5743378478285b105fd76df21cf2aa1c3b19f'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 8790656
+file-id = 9886913
 project-id = 1552628
 
 [[x-prismlauncher-dependencies]]

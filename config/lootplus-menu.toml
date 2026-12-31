@@ -1,0 +1,69 @@
+#Allow eligible mobs to drop loot bags.
+#Changes apply after restarting Minecraft or the server.
+LootBagDropping = true
+#Maximum bag stack size. Restart Minecraft.
+#Changes apply after restarting Minecraft or the server.
+#Range: 3 ~ 64
+LootBagStackSize = 16
+#Roll more than one distinct reward type per bag.
+#Changes apply after restarting Minecraft or the server.
+AllowMultipleRewardTypes = false
+#Minimum distinct types in multiple-reward mode.
+#Changes apply after restarting Minecraft or the server.
+#Range: 1 ~ 64
+MinRewardTypesPerBag = 1
+#Maximum distinct types in multiple-reward mode.
+#Changes apply after restarting Minecraft or the server.
+#Range: 1 ~ 64
+MaxRewardTypesPerBag = 3
+#Generate loot crates in eligible new chunks.
+#Changes apply after restarting Minecraft or the server.
+LootCrateGeneration = false
+#Chance that an eligible mob rolls for a bag.
+#Changes apply after restarting Minecraft or the server.
+#Range: 0.0 ~ 100.0
+BaseChance = 100.0
+#Allow boss loot bags.
+#Changes apply after restarting Minecraft or the server.
+BossLootBags = true
+#Common cutoff on the shared drop roll.
+#Changes apply after restarting Minecraft or the server.
+#Range: 0.0 ~ 100.0
+CommonLootBagDropChance = 60.0
+#Uncommon cutoff on the shared drop roll.
+#Changes apply after restarting Minecraft or the server.
+#Range: 0.0 ~ 100.0
+UncommonLootBagDropChance = 15.0
+#Rare cutoff on the shared drop roll.
+#Changes apply after restarting Minecraft or the server.
+#Range: 0.0 ~ 100.0
+RareLootBagDropChance = 10.0
+#Epic cutoff on the shared drop roll.
+#Changes apply after restarting Minecraft or the server.
+#Range: 0.0 ~ 100.0
+EpicLootBagDropChance = 5.0
+#Allow players to inspect bag rewards.
+#Changes apply after restarting Minecraft or the server.
+ShowLootInspector = true
+#item-or-#tag | weight | amount or min-max
+#Changes apply after restarting Minecraft or the server.
+"Common Loot Bag" = ["refinedstorage:quartz_enriched_iron|100.0|2-4", "refinedstorage:silicon|40.0|2-4", "thermal:invar_ingot|25.0|1-1", "thermal:tin_ingot|15.0|2-4", "immersiveengineering:ingot_aluminum|10.0|1-2"]
+#item-or-#tag | weight | amount or min-max
+#Changes apply after restarting Minecraft or the server.
+"Uncommon Loot Bag" = ["thermal:electrum_ingot|100.0|1-3", "refinedstorage:1k_storage_part|40.0|1-1", "immersiveengineering:ingot_constantan|25.0|1-1", "mysticalagriculture:inferium_essence|15.0|2-6", "integrateddynamics:variable|10.0|2-6"]
+#item-or-#tag | weight | amount or min-max
+#Changes apply after restarting Minecraft or the server.
+"Rare Loot Bag" = ["refinedstorage:basic_processor|100.0|1-1", "refinedstorage:1k_storage_disk|40.0|1-1", "immersiveengineering:ingot_steel|25.0|1-1", "mysticalagriculture:prosperity_shard|15.0|1-3", "refinedstorage:speed_upgrade|10.0|1-1"]
+#item-or-#tag | weight | amount or min-max
+#Changes apply after restarting Minecraft or the server.
+"Epic Loot Bag" = ["refinedstorage:improved_processor|100.0|1-1", "refinedstorage:16k_storage_disk|40.0|1-1", "immersiveengineering:ingot_silver|25.0|1-1", "integrateddynamics:logic_director|15.0|1-1", "refinedstorage:crafting_upgrade|10.0|1-1"]
+#item-or-#tag | weight | amount or min-max
+#Changes apply after restarting Minecraft or the server.
+"Boss Loot Bag" = ["refinedstorage:advanced_processor|100.0|1-2", "refinedstorage:64k_storage_disk|40.0|1-1", "refinedstorage:wireless_grid|25.0|1-1", "refinedstorage:network_card|15.0|1-1", "waystones:bound_scroll|10.0|1-1"]
+#namespace:entity | tier | chance percent
+#Changes apply after restarting Minecraft or the server.
+"Mob Drop Overrides" = []
+#tier | item-or-#tag | weight | min | max
+#Changes apply after restarting Minecraft or the server.
+"Extra Loot Pools" = []
+

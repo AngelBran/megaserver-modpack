@@ -1,20 +1,21 @@
-filename = 'IntegratedDynamics-1.20.1-1.31.2.jar'
-name = 'Integrated Dynamics'
+filename = 'IntegratedDynamics-1.20.1-1.31.6.jar'
+name = 'IntegratedDynamics'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.20.1-1.31.2'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.20.1-1.31.6'
 
 [download]
-hash = '680493872c2673ca88fbe5e1615d68fa6f8b9d595d3379290980997b804479ff93f0bbe8d4e2e154209c262d64d02694c791b8b78a345420901d0973a56e7505'
+hash = '489e13df6d9da8953b8436db97d6b323138589cff49038c279ae18993a5cd095019a819e6db0ae3a153542b5bfb0dc7e444985d8d9700cd8e5149da1178638d5'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/yYzdQHJI/versions/S0j4LrvJ/IntegratedDynamics-1.20.1-1.31.2.jar'
+url = 'https://cdn.modrinth.com/data/yYzdQHJI/versions/2Dmelf7x/IntegratedDynamics-1.20.1-1.31.6.jar'
 
 [update.modrinth]
 mod-id = 'yYzdQHJI'
-version = 'S0j4LrvJ'
+version = '2Dmelf7x'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'oFXrCkDI'

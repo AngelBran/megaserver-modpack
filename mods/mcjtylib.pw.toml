@@ -1,18 +1,19 @@
-filename = 'mcjtylib-1.20-8.0.8.jar'
+filename = 'mcjtylib-1.20-8.0.13.jar'
 name = 'McJtyLib'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'McJtyLib - 1.20-8.0.8'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'McJtyLib - 1.20-8.0.13'
 
 [download]
-hash = 'b065a249103feb80341cbd005a6baf8601d15684'
+hash = 'bf9856a93e1b0e7e447a485264b3323744eefb06'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update.curseforge]
-file-id = 8256165
+file-id = 10644531
 project-id = 233105
 
 [[x-prismlauncher-dependencies]]

@@ -1,0 +1,11 @@
+#Allow harvesting mature Prosperity Shard Crops by right-clicking.
+rightClickHarvest = true
+#Allow Mystical Agriculture Essence Farmlands to grant a 10%-20% chance for a secondary seed drop.
+secondarySeedDrop = true
+#Chance for manually harvested mature Prosperity Shard Crops to drop Mystical Agriculture Fertilized Essence.
+#Range: 0.0 ~ 1.0
+fertilizedEssenceChance = 0.05
+#Multiplier applied to Prosperity Shard Crop growth speed (1.0 = standard crop speed).
+#Range: 0.1 ~ 10.0
+growthSpeedMultiplier = 1.0
+
