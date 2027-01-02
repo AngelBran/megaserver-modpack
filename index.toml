@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/InventoryHUD/curios.json"
-hash = "de5deac0c1972a544038ff82bf058ff63ec57b09e6c3fcbcb827f2b542a4b5b9"
+hash = "ab6f8b3fa741fe4adca4669d88ee0414d4d81e45f31cf5d1ba95d2fd0314db88"
 preserve = true
 
 [[files]]
@@ -226,6 +226,10 @@ preserve = true
 [[files]]
 file = "config/functionalstorage/functionalstorage-common.toml"
 hash = "7448d9dae7478701324882d390f632a7b32dd9ae1a5fd07770ad12b2b70c1972"
+
+[[files]]
+file = "config/gear_visibility/07213b12-5884-4e52-9a96-81c8dc04da1c.json"
+hash = "9fe1ed4015531e070ef93dae6e22a9bb69ab270c1e89092a2ad020bd80c9d47e"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -532,7 +536,7 @@ hash = "194ada47b209c03eb48329db2058c478b478e9eb59ee3a2277d2dabaf1d1de0a"
 
 [[files]]
 file = "config/pmmo-client.toml"
-hash = "0fb127646d534a59044c89abad8f9dd0e2c1605e484fe04959ab4a6341882e57"
+hash = "448eee1cd6fb790872fe76ed45e1b41a7b155f4fb657baa23c4991a25769ea59"
 preserve = true
 
 [[files]]
@@ -569,6 +573,10 @@ preserve = true
 [[files]]
 file = "config/scannable-common.toml"
 hash = "9fba83698c6e06e5df9959e0fa46a5e034f0ba65d69271e8e52af07c54ba2831"
+
+[[files]]
+file = "config/simplesethome-common.toml"
+hash = "6af219f5cf5d18ef5c1b0db589f2f40a51b52038c4d209e029e972d69cac8603"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -1052,6 +1060,11 @@ metafile = true
 [[files]]
 file = "mods/silent-lib.pw.toml"
 hash = "cfd9bc3b5ed2a115cb1f2adc4e945051b142e8738494738496bbd8ef329dff52"
+metafile = true
+
+[[files]]
+file = "mods/simple-sethome.pw.toml"
+hash = "b6daa18ca8bd66c5868be50173d38edd45b40cd849a41c656a7a4447bade7c6c"
 metafile = true
 
 [[files]]

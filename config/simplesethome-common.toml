@@ -1,0 +1,19 @@
+
+[homes]
+	#Базовое количество домов у игрока (без учёта убийств дракона и экстра-слотов)
+	#Range: 1 ~ 100
+	maxHomes = 3
+	#Выдавать ли +1 слот за каждое убийство Ender Dragon
+	enableDragonBonus = true
+
+[teleport]
+	#Задержка телепортации в секундах
+	#Range: 1 ~ 60
+	delaySeconds = 5
+	#Отменять телепортацию при движении игрока
+	cancelOnMove = true
+	#Отменять телепортацию при получении урона
+	cancelOnDamageReceived = true
+	#Отменять телепортацию при нанесении урона (игроку или мобу)
+	cancelOnDamageDealt = true
+

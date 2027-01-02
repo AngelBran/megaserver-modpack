@@ -1,0 +1,8 @@
+filename = 'tpateleport-1.0.0.jar'
+name = 'Tpa Teleport'
+side = 'server'
+
+[download]
+url = 'https://cdn.modrinth.com/data/D6SzkjIt/versions/PDgQhaa6/tpateleport-1.0.0.jar'
+hash-format = 'sha512'
+hash = '317d4ec2d2a62f481a480ac1d3c1d7cd0eddd773f45f79cf543ad68a4777e290f0a839c5129e4fd32e68450c8309aa5040d4d38f7136447ce9b4260afb986dfd'
