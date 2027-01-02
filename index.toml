@@ -246,7 +246,7 @@ hash = "728dcca3a45c8350e379078da02812cca77acb7e7a2d36011ddf5fe861b29bdb"
 
 [[files]]
 file = "config/industrialforegoing/machine-agriculture-husbandry.toml"
-hash = "484134b6eb217dd86b2673dff189ff66cc95cb5c0f00c8a043a59a19f9d11446"
+hash = "428acab076a5d704dad27dbb57bf930f957fe2b7a2e518a578154843f5afd9ec"
 
 [[files]]
 file = "config/industrialforegoing/machine-core.toml"
@@ -254,15 +254,15 @@ hash = "99793f055a9ada10ee5867d6adfa2d94d167a32715ed021afa9c4d0ed0d43f4a"
 
 [[files]]
 file = "config/industrialforegoing/machine-generator.toml"
-hash = "e9084cb592caa6318f721c31c521c657ea689b56ccb0508fc8c81cdbe9a503cc"
+hash = "d52e7694a2ca779cca21b82a12f7a2b51aef19a9a17fbe8f070e102520b5106a"
 
 [[files]]
 file = "config/industrialforegoing/machine-misc.toml"
-hash = "a938f14316972cfed37a9f1fff2a289fe5ae5e7eaaeeef352a902541c5974148"
+hash = "5638144c85741b0ceb572835d55065d5951af255ab05a2f9648a884f1ef5b01b"
 
 [[files]]
 file = "config/industrialforegoing/machine-resource-production.toml"
-hash = "4795ab211cd8334c3a468ab26843d6f124333bea34871c1f50bb8cbc92221e4e"
+hash = "b54721666b88de06f117f2bc94188db400a5ebf3dcc7a124eea2a8e3f20d7f44"
 
 [[files]]
 file = "config/integratedcrafting-common.toml"
