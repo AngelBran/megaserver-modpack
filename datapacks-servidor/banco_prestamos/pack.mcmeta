@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Banco de Prestamos - nucleo: pedir/pagar prestamos con interes diario y plazo limite"
+  }
+}

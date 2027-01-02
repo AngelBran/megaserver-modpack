@@ -65,6 +65,14 @@ Instancia de Prism  --actualizar-pack.ps1-->  este repo  --push-->  GitHub (raw)
   `hash`). No van en la instancia ni les llegan a los amigos (`.packwizignore`); los sube `sincronizar-servidor.ps1`. Para actualizar uno, cambia
   esos datos por los de la versión nueva; para quitarlo, borra el archivo. Luego, `sincronizar-servidor`.
   Comprueba que sus dependencias estén en el pack o también en esa carpeta.
+- **Datapacks del servidor:** las fuentes van en `datapacks-servidor/<nombre>/` (no llegan a los amigos). Se suben como ZIP, con
+  `pack.mcmeta` en la raíz, usando `servidor.ps1 subir world/datapacks/<nombre>.zip <zip local>`, y luego `/reload`. `cost_teleport`
+  difiere del de `satisminecraft-datapacks`: exime a los derribados de Hardcore Revival y los viajes de Ad Astra.
+  `banco_prestamos` también: plazos por tiempo conectado (no por días del mundo), la deuda es en monedas (saldo virtual) y hay un
+  Cobrador por deudor. Precios y rarezas: `mercado/catalogo.mcfunction` (tras editarlo, `/reload`; los precios actuales se conservan).
+  No quites el 25 % extra de `mercado/cotizar_compra`: evita ganar monedas comprando y revendiendo.
+  Avisos a Telegram: tgbridge no reenvía `tellraw`, solo progresos; por eso `aviso/` concede y retira uno (texto fijo, con rango de monedas).
+  Reiniciar una cuenta (operador): `/execute as <jugador> run function banco_prestamos:reset_player`.
 - `tgbridge` va en la instancia y en el pack: sin el, el cliente marca el servidor con una X roja. Guarda el token del bot de Telegram en `config/tgbridge/config.yml`, solo en el servidor. No lo
   copies al repo ni lo muestres.
 

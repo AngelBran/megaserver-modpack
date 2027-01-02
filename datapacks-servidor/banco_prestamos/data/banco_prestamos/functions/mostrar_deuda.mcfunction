@@ -1,0 +1,18 @@
+tellraw @s [{"text":"Deuda: ","color":"yellow"},{"score":{"name":"@s","objective":"bp.deuda"},"color":"white"},{"text":" monedas de ","color":"yellow"},{"score":{"name":"@s","objective":"bp.credito"},"color":"white"},{"text":" de crédito (interés acumulado: ","color":"yellow"},{"score":{"name":"@s","objective":"bp.intacum"},"color":"white"},{"text":")","color":"yellow"}]
+scoreboard players operation @s bp.resta = @s bp.tlimite
+scoreboard players operation @s bp.resta -= @s bp.dia
+execute if score @s bp.mora matches 0 run tellraw @s [{"text":"Vence en ","color":"yellow"},{"score":{"name":"@s","objective":"bp.resta"},"color":"white"},{"text":" días de juego (20 min conectado cada uno)","color":"yellow"}]
+execute if score @s bp.mora matches 1 run tellraw @s [{"text":"EN MORA: plazo vencido, la deuda sigue creciendo.","color":"red","bold":true}]
+tellraw @s [{"text":"Pediste prestado:","color":"yellow"}]
+execute if score @s bp.p1 matches 1.. run tellraw @s [{"text":"  Hierro: ","color":"white"},{"score":{"name":"@s","objective":"bp.p1"},"color":"white"}]
+execute if score @s bp.p2 matches 1.. run tellraw @s [{"text":"  Oro: ","color":"yellow"},{"score":{"name":"@s","objective":"bp.p2"},"color":"white"}]
+execute if score @s bp.p3 matches 1.. run tellraw @s [{"text":"  Cobre: ","color":"gold"},{"score":{"name":"@s","objective":"bp.p3"},"color":"white"}]
+execute if score @s bp.p4 matches 1.. run tellraw @s [{"text":"  Redstone: ","color":"red"},{"score":{"name":"@s","objective":"bp.p4"},"color":"white"}]
+execute if score @s bp.p5 matches 1.. run tellraw @s [{"text":"  Diamante: ","color":"aqua"},{"score":{"name":"@s","objective":"bp.p5"},"color":"white"}]
+execute if score @s bp.p7 matches 1.. run tellraw @s [{"text":"  Bola de Slime: ","color":"light_purple"},{"score":{"name":"@s","objective":"bp.p7"},"color":"white"}]
+execute if score @s bp.p8 matches 1.. run tellraw @s [{"text":"  Perla de Ender: ","color":"green"},{"score":{"name":"@s","objective":"bp.p8"},"color":"white"}]
+execute if score @s bp.p10 matches 1.. run tellraw @s [{"text":"  Hilo: ","color":"white"},{"score":{"name":"@s","objective":"bp.p10"},"color":"white"}]
+execute if score @s bp.p12 matches 1.. run tellraw @s [{"text":"  Cuarzo: ","color":"white"},{"score":{"name":"@s","objective":"bp.p12"},"color":"white"}]
+execute if score @s bp.p13 matches 1.. run tellraw @s [{"text":"  Carbón: ","color":"gray"},{"score":{"name":"@s","objective":"bp.p13"},"color":"white"}]
+execute if score @s bp.p14 matches 1.. run tellraw @s [{"text":"  Fragmento de Netherita: ","color":"dark_gray"},{"score":{"name":"@s","objective":"bp.p14"},"color":"white"}]
+execute if score @s bp.p15 matches 1.. run tellraw @s [{"text":"  Plantilla de Netherita: ","color":"dark_purple"},{"score":{"name":"@s","objective":"bp.p15"},"color":"white"}]

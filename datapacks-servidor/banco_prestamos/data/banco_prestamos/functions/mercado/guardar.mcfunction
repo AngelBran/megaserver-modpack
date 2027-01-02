@@ -1,0 +1,26 @@
+# Guarda el precio nuevo ($s2) del item $item.
+execute if score $item bp.m matches 1 run scoreboard players operation $i1 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 2 run scoreboard players operation $i2 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 3 run scoreboard players operation $i3 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 4 run scoreboard players operation $i4 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 5 run scoreboard players operation $i5 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 6 run scoreboard players operation $i6 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 7 run scoreboard players operation $i7 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 8 run scoreboard players operation $i8 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 9 run scoreboard players operation $i9 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 10 run scoreboard players operation $i10 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 11 run scoreboard players operation $i11 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 12 run scoreboard players operation $i12 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 13 run scoreboard players operation $i13 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 14 run scoreboard players operation $i14 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 15 run scoreboard players operation $i15 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 16 run scoreboard players operation $i16 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 17 run scoreboard players operation $i17 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 18 run scoreboard players operation $i18 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 19 run scoreboard players operation $i19 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 20 run scoreboard players operation $i20 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 21 run scoreboard players operation $i21 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 22 run scoreboard players operation $i22 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 23 run scoreboard players operation $i23 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 24 run scoreboard players operation $i24 bp.nivel = $s2 bp.m
+execute if score $item bp.m matches 25 run scoreboard players operation $i25 bp.nivel = $s2 bp.m

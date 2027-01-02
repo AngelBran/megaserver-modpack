@@ -1,0 +1,26 @@
+# Da bp.entrega unidades del item $item.
+execute if score $item bp.m matches 1 run function banco_prestamos:dar/hierro
+execute if score $item bp.m matches 2 run function banco_prestamos:dar/oro
+execute if score $item bp.m matches 3 run function banco_prestamos:dar/cobre
+execute if score $item bp.m matches 4 run function banco_prestamos:dar/redstone
+execute if score $item bp.m matches 5 run function banco_prestamos:dar/diamante
+execute if score $item bp.m matches 6 run function banco_prestamos:dar/esmeralda
+execute if score $item bp.m matches 7 run function banco_prestamos:dar/bola_slime
+execute if score $item bp.m matches 8 run function banco_prestamos:dar/perla_ender
+execute if score $item bp.m matches 9 run function banco_prestamos:dar/polvora
+execute if score $item bp.m matches 10 run function banco_prestamos:dar/hilo
+execute if score $item bp.m matches 11 run function banco_prestamos:dar/pluma
+execute if score $item bp.m matches 12 run function banco_prestamos:dar/cuarzo
+execute if score $item bp.m matches 13 run function banco_prestamos:dar/carbon
+execute if score $item bp.m matches 14 run function banco_prestamos:dar/netherita
+execute if score $item bp.m matches 15 run function banco_prestamos:dar/plantilla_herreria
+execute if score $item bp.m matches 16 run function banco_prestamos:dar/lapislazuli
+execute if score $item bp.m matches 17 run function banco_prestamos:dar/piedra_luminosa
+execute if score $item bp.m matches 18 run function banco_prestamos:dar/hueso
+execute if score $item bp.m matches 19 run function banco_prestamos:dar/trigo
+execute if score $item bp.m matches 20 run function banco_prestamos:dar/verruga
+execute if score $item bp.m matches 21 run function banco_prestamos:dar/amatista
+execute if score $item bp.m matches 22 run function banco_prestamos:dar/cuero
+execute if score $item bp.m matches 23 run function banco_prestamos:dar/obsidiana
+execute if score $item bp.m matches 24 run function banco_prestamos:dar/vara_blaze
+execute if score $item bp.m matches 25 run function banco_prestamos:dar/lagrima_ghast

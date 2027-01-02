@@ -1,0 +1,16 @@
+# Registro permanente: todo lo que el jugador ha pedido prestado. No se borra al pagar.
+scoreboard players set @s bp.historial 0
+tellraw @s [{"text":"--- Historial de préstamos (total) ---","color":"yellow"}]
+execute if score @s bp.h1 matches 1.. run tellraw @s [{"text":"  Hierro: ","color":"white"},{"score":{"name":"@s","objective":"bp.h1"},"color":"white"}]
+execute if score @s bp.h2 matches 1.. run tellraw @s [{"text":"  Oro: ","color":"yellow"},{"score":{"name":"@s","objective":"bp.h2"},"color":"white"}]
+execute if score @s bp.h3 matches 1.. run tellraw @s [{"text":"  Cobre: ","color":"gold"},{"score":{"name":"@s","objective":"bp.h3"},"color":"white"}]
+execute if score @s bp.h4 matches 1.. run tellraw @s [{"text":"  Redstone: ","color":"red"},{"score":{"name":"@s","objective":"bp.h4"},"color":"white"}]
+execute if score @s bp.h5 matches 1.. run tellraw @s [{"text":"  Diamante: ","color":"aqua"},{"score":{"name":"@s","objective":"bp.h5"},"color":"white"}]
+execute if score @s bp.h7 matches 1.. run tellraw @s [{"text":"  Bola de Slime: ","color":"light_purple"},{"score":{"name":"@s","objective":"bp.h7"},"color":"white"}]
+execute if score @s bp.h8 matches 1.. run tellraw @s [{"text":"  Perla de Ender: ","color":"green"},{"score":{"name":"@s","objective":"bp.h8"},"color":"white"}]
+execute if score @s bp.h10 matches 1.. run tellraw @s [{"text":"  Hilo: ","color":"white"},{"score":{"name":"@s","objective":"bp.h10"},"color":"white"}]
+execute if score @s bp.h12 matches 1.. run tellraw @s [{"text":"  Cuarzo: ","color":"white"},{"score":{"name":"@s","objective":"bp.h12"},"color":"white"}]
+execute if score @s bp.h13 matches 1.. run tellraw @s [{"text":"  Carbón: ","color":"gray"},{"score":{"name":"@s","objective":"bp.h13"},"color":"white"}]
+execute if score @s bp.h14 matches 1.. run tellraw @s [{"text":"  Fragmento de Netherita: ","color":"dark_gray"},{"score":{"name":"@s","objective":"bp.h14"},"color":"white"}]
+execute if score @s bp.h15 matches 1.. run tellraw @s [{"text":"  Plantilla de Netherita: ","color":"dark_purple"},{"score":{"name":"@s","objective":"bp.h15"},"color":"white"}]
+tellraw @s [{"text":"Total prestado: ","color":"yellow"},{"score":{"name":"@s","objective":"bp.htotal"},"color":"white"},{"text":" monedas","color":"yellow"}]

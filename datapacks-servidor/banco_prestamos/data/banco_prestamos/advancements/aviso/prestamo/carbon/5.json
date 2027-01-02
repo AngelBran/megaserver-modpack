@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:coal"
+    },
+    "title": "Préstamo: Carbón",
+    "description": "10 000 monedas o más",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "aviso": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

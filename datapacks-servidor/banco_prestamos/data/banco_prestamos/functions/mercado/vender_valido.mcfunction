@@ -1,0 +1,5 @@
+function banco_prestamos:mercado/vender_nucleo
+scoreboard players operation @s bp.saldo += $total bp.m
+execute if score $q bp.m matches 1.. run tellraw @s [{"text":"[Banco] ","color":"gold"},{"text":"Vendiste ","color":"green"},{"score":{"name":"$q","objective":"bp.m"},"color":"white"},{"text":" × ","color":"green"},{"nbt":"nombre","storage":"banco_prestamos:m","color":"white"},{"text":" por ","color":"green"},{"score":{"name":"$total","objective":"bp.m"},"color":"white"},{"text":" monedas. Saldo: ","color":"green"},{"score":{"name":"@s","objective":"bp.saldo"},"color":"white"}]
+execute if score $q bp.m matches 0 if score $devuelto bp.m matches 0 run tellraw @s [{"text":"[Banco] ","color":"gold"},{"text":"No llevas ese ítem en el inventario: ","color":"gray"},{"nbt":"nombre","storage":"banco_prestamos:m","color":"white"}]
+execute if score $devuelto bp.m matches 1 run tellraw @s [{"text":"[Banco] ","color":"gold"},{"text":"Es muy poca cantidad: no llega a 1 moneda. Te la devolvimos.","color":"gray"}]
